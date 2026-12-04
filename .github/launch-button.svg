@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 459 64" width="459" height="64" role="img" aria-label="Open Mukherjee Family Tree — deeplydiligent.github.io/mukherjee-family-tree">
+  <defs>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+    <linearGradient id="innerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="455" height="60" rx="30" fill="url(#btnGrad)"/>
+  <rect x="4" y="4" width="451" height="56" rx="28" fill="url(#innerBg)"/>
+  <circle cx="32" cy="32" r="6" fill="#34d399"/>
+  <circle cx="32" cy="32" r="10" fill="#34d399" fill-opacity="0.22"/>
+  <text x="54" y="29" fill="#f0f6fc" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700">Open Mukherjee Family Tree</text>
+  <text x="54" y="47" fill="#8b949e" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5">deeplydiligent.github.io/mukherjee-family-tree</text>
+  <circle cx="427" cy="32" r="15" fill="url(#btnGrad)" fill-opacity="0.18"/>
+  <path d="M422 37 L432 27 M424 27 L432 27 L432 35" stroke="url(#btnGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

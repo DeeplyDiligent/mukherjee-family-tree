@@ -6,6 +6,12 @@
   <img src="https://img.shields.io/badge/HTML%20%2F%20JS-Zero%20Build-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="" /> <img src="https://img.shields.io/badge/Data-family--data.json-10b981?style=for-the-badge" alt="" />
 </p>
 
+<p align="center">
+  <a href="https://deeplydiligent.github.io/mukherjee-family-tree/">
+    <img src=".github/launch-button.svg" alt="Open Mukherjee Family Tree" />
+  </a>
+</p>
+
 ## Overview
 
 An interactive, mobile-friendly family register for the Mukherjee & Banerjee family covering branches A–G (330 people across 217 family entries), powered by plain HTML/CSS/JS with zero build step.
