@@ -1,4 +1,11 @@
-# Mukherjee & Banerjee family tree
+<p align="center">
+  <img src=".github/banner.svg" alt="FAMILY TREE" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML%20%2F%20JS-Zero%20Build-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="" /> <img src="https://img.shields.io/badge/Data-family--data.json-10b981?style=for-the-badge" alt="" />
+</p>
+
 
 An expandable family register covering branches A–G, with 330 people in 217 family entries. `family-data.json` is the sole maintained family dataset.
 
