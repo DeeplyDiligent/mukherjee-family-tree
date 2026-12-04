@@ -6,8 +6,35 @@
   <img src="https://img.shields.io/badge/HTML%20%2F%20JS-Zero%20Build-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="" /> <img src="https://img.shields.io/badge/Data-family--data.json-10b981?style=for-the-badge" alt="" />
 </p>
 
+## Overview
 
-An expandable family register covering branches A–G, with 330 people in 217 family entries. `family-data.json` is the sole maintained family dataset.
+An interactive, mobile-friendly family register for the Mukherjee & Banerjee family covering branches A–G (330 people across 217 family entries), powered by plain HTML/CSS/JS with zero build step.
+
+## Features
+
+- Single source of truth in `family-data.json` with expandable branch navigation.
+- Zero build or npm step required to view locally.
+- Built-in LAN preview script (`scripts/serve_lan.py`) and automated data/UI tests.
+
+## Getting Started
+
+```bash
+# Serve locally with Python 3 (no build required)
+python3 scripts/serve_lan.py
+
+# Run data and UI tests
+npm install
+npm test
+```
+
+## Project Layout
+
+- `index.html`, `family-tree.html`, `family-tree.js`, `family-tree.css` — Interactive family tree UI
+- `family-data.json` — Authoritative family register data
+- `scripts/` — Local LAN server and maintenance helpers
+- `tests/` — Data integrity and UI regression tests
+
+---
 
 ## Open locally
 
